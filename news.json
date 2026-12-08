@@ -1,12 +1,22 @@
 {
- "updated": 1796702460,
- "count": 103,
+ "updated": 1796706059,
+ "count": 102,
  "items": [
+  {
+   "title": "Harga emas di Pegadaian Selasa ini",
+   "snippet": "Harga emas di laman Pegadaian, Selasa pukul 10.55 WIB, menunjukkan harga emas jenama Galeri24, Antam, dan UBS masing-masing di Rp2.402.000, Rp2.563.000, dan Rp2.425.000 per gram.Berikut daftar lengkap harga emas...",
+   "url": "https://kepri.antaranews.com/berita/276643/harga-emas-di-pegadaian-selasa-ini",
+   "source": "ANTARA_KEPRI",
+   "publisher": "Antara Kepri",
+   "lang": "id",
+   "time": 1796703897,
+   "image": "https://img.antaranews.com/cache/800x533/2026/08/22/Harga-emas-Antam-turun-290726-RIV-3.jpg"
+  },
   {
    "title": "Harga Emas Antam Turun Tajam!",
    "snippet": "Harga emas Antam hari ini mengalami penurunan.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8788038/harga-emas-antam-turun-tajam",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1796698453,
@@ -206,7 +216,7 @@
    "title": "Harga Emas Antam Naik Lagi!",
    "snippet": "Harga emas Antam kembali menguat pada perdagangan hari ini, Senin (7/12/2026).",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8786450/harga-emas-antam-naik-lagi",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1796610514,
@@ -1011,26 +1021,6 @@
    "lang": "id",
    "time": 1796103540,
    "image": "https://cdn0-production-images-kly.akamaized.net/hSziw1l3lVdAuZU7yARgTrjAUOo=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/976573/original/043185800_1441279137-harga-emas-5.jpg"
-  },
-  {
-   "title": "Harga Emas Pegadaian 1 Desember 2026: Galeri24 dan UBS Sentuh Rp 2,3 Juta",
-   "snippet": "Berikut daftar lengkap harga emas buatan Galeri24, Antam dan UBS di Pegadaian yang kompak turun pada Selasa, (1/12/2026).",
-   "url": "https://www.liputan6.com/bisnis/read/8345839/harga-emas-pegadaian-1-desember-2026-galeri24-dan-ubs-sentuh-rp-23-juta",
-   "source": "LIPUTAN6_BISNIS",
-   "publisher": "Liputan6 Bisnis",
-   "lang": "id",
-   "time": 1796098710,
-   "image": "https://cdn1-production-images-kly.akamaized.net/3z5K9tHUYlAiTntmg4HExne6VCw=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/3975039/original/078300400_1648205647-20220325-Harga-emas-pegadaian-naik-ANGGA-4.jpg"
-  },
-  {
-   "title": "Harga emas di Pegadaian awal Desember kompak turun",
-   "snippet": "Harga emas di laman Pegadaian yang dikutip di Jakarta, Selasa, pukul 10.54 WIB, menunjukkan harga emas jenama Galeri24, Antam, dan UBS kompak turun, masing-masing di angka Rp2.361.000, Rp2.535.000, dan Rp2.384.000 per...",
-   "url": "https://kepri.antaranews.com/berita/275767/harga-emas-di-pegadaian-awal-desember-kompak-turun",
-   "source": "ANTARA_KEPRI",
-   "publisher": "Antara Kepri",
-   "lang": "id",
-   "time": 1796098495,
-   "image": "https://img.antaranews.com/cache/800x533/2026/11/09/layanan-atm-emas-di-medan-2902811.jpg"
   }
  ]
 }
