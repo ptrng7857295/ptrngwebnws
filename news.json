@@ -1,7 +1,37 @@
 {
- "updated": 1796860891,
- "count": 105,
+ "updated": 1796864477,
+ "count": 106,
  "items": [
+  {
+   "title": "Harga Emas Galeri 24, UBS, Antam dan Antam Retro Hari Ini Turun Semua",
+   "snippet": "Harga emas batangan yang tersedia di Galeri 24 milik Pegadaian melemah lagi pada hari ini, Kamis (10/12/2026).",
+   "url": "https://www.cnbcindonesia.com/research/20261210073058-128-792761/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-turun-semua",
+   "source": "CNBC_NEWS",
+   "publisher": "CNBC Indonesia",
+   "lang": "id",
+   "time": 1796862902,
+   "image": "https://awsimages.detik.net.id/visual/2026/11/06/suasana-galeri-24-di-jakarta-jumat-6112026-cnbc-indonesiatri-susilo-1793948595711_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Harga Emas Terbang Meski The Fed Naikkan Bunga",
+   "snippet": "Emas dunia kembali menembus US$ 3.800 per ons di tengah ketidakpastian kebijakan moneter AS dan konflik Timur Tengah.",
+   "url": "https://www.liputan6.com/bisnis/read/8351655/harga-emas-terbang-meski-the-fed-naikkan-bunga",
+   "source": "LIPUTAN6_BISNIS",
+   "publisher": "Liputan6 Bisnis",
+   "lang": "id",
+   "time": 1796862601,
+   "image": "https://cdn0-production-images-kly.akamaized.net/IyX9XAlQo6Hcwo9xGGr2hepwcNg=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9309013/original/069225700_1785214716-107347162-1702486289346-gettyimages-1852400117-_cf23021_tuz1gxpa.webp"
+  },
+  {
+   "title": "Harga Emas Melonjak Meski The Fed Naikkan Bunga, Jual atau Beli?",
+   "snippet": "Harga emas dunia melesat pada perdagangan kemarin.",
+   "url": "https://www.bloombergtechnoz.com/detail-news/130234/harga-emas-melonjak-meski-the-fed-naikkan-bunga-jual-atau-beli",
+   "source": "BLOOMBERG_TECHNOZ",
+   "publisher": "Bloomberg Technoz",
+   "lang": "id",
+   "time": 1796861324,
+   "image": "https://images.bloombergtechnoz.com/data/2023/01/image-20230120132317.jpg"
+  },
   {
    "title": "Harga Emas Melambung 2% Tapi Awas Hari ini Mulai Dibanting Lagi!",
    "snippet": "Harga emas melonjak lebih dari 2% ke level tertinggi dalam tiga pekan pada Rabu. Namun, harganya mulai dibanting pada hari ini.",
@@ -1031,26 +1061,6 @@
    "lang": "id",
    "time": 1796261849,
    "image": "https://images.bloombergtechnoz.com/data/2025/04/image-20250411085037.jpeg"
-  },
-  {
-   "title": "Data Tenaga Kerja Tak Sesuai Harapan, Harga Emas Dunia Melompat",
-   "snippet": "Harga emas dunia naik 1,3 persen setelah data ketenagakerjaan AS di bawah perkiraan meredakan kekhawatiran suku bunga tinggi.",
-   "url": "https://www.liputan6.com/bisnis/read/8347275/data-tenaga-kerja-tak-sesuai-harapan-harga-emas-dunia-melompat",
-   "source": "LIPUTAN6_BISNIS",
-   "publisher": "Liputan6 Bisnis",
-   "lang": "id",
-   "time": 1796258128,
-   "image": "https://cdn0-production-images-kly.akamaized.net/IyX9XAlQo6Hcwo9xGGr2hepwcNg=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9309013/original/069225700_1785214716-107347162-1702486289346-gettyimages-1852400117-_cf23021_tuz1gxpa.webp"
-  },
-  {
-   "title": "Harga Emas Bangkit Usai Turun 2 Hari Beruntun, Jual atau Beli?",
-   "snippet": "Harga emas dunia naik pada perdagangan kemarin. Kenaikan datang usai harga sang logam mulia turun dua hari beruntun.",
-   "url": "https://www.bloombergtechnoz.com/detail-news/129599/harga-emas-bangkit-usai-turun-2-hari-beruntun-jual-atau-beli",
-   "source": "BLOOMBERG_TECHNOZ",
-   "publisher": "Bloomberg Technoz",
-   "lang": "id",
-   "time": 1796256985,
-   "image": "https://images.bloombergtechnoz.com/data/2025/10/image-20251028141030.jpg"
   }
  ]
 }
