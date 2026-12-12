@@ -1,7 +1,37 @@
 {
- "updated": 1797033665,
- "count": 109,
+ "updated": 1797037263,
+ "count": 110,
  "items": [
+  {
+   "title": "Harga Emas Sepekan: Sempat Anjlok, Kini Kembali Menguat",
+   "snippet": "Harga emas bangkit setelah mencatatkan penurunan harian terbesar sejak September.",
+   "url": "https://www.bloombergtechnoz.com/detail-news/130474/harga-emas-sepekan-sempat-anjlok-kini-kembali-menguat",
+   "source": "BLOOMBERG_TECHNOZ",
+   "publisher": "Bloomberg Technoz",
+   "lang": "id",
+   "time": 1797037200,
+   "image": "https://images.bloombergtechnoz.com/data/2026/11/image-20261112184026.jpg"
+  },
+  {
+   "title": "Harga Emas Galeri 24, UBS, Antam dan Antam Retro Hari Ini Ambruk Semua",
+   "snippet": "Harga emas batangan yang tersedia di Galeri 24 milik Pegadaian kompak melemah pada hari ini, Sabtu (12/12/2026).",
+   "url": "https://www.cnbcindonesia.com/research/20261212073105-128-793555/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-ambruk-semua",
+   "source": "CNBC_NEWS",
+   "publisher": "CNBC Indonesia",
+   "lang": "id",
+   "time": 1797036553,
+   "image": "https://awsimages.detik.net.id/visual/2025/04/15/pengunjung-membeli-emas-perhiasan-dan-logam-mulia-di-butik-galeri-24-jakarta-selasa-1542025-cnbc-indonesiamuhammad-sabki-1744706148631_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Harga Emas Dunia Mulai Pulih, Ancaman Belum Hilang",
+   "snippet": "Harga emas dunia menguat 1,3 persen setelah sempat menyentuh level terendah dalam sepekan. Namun, logam mulia masih terancam mencatat penurunan mingguan.",
+   "url": "https://www.liputan6.com/bisnis/read/8352971/harga-emas-dunia-mulai-pulih-ancaman-belum-hilang",
+   "source": "LIPUTAN6_BISNIS",
+   "publisher": "Liputan6 Bisnis",
+   "lang": "id",
+   "time": 1797034827,
+   "image": "https://cdn0-production-images-kly.akamaized.net/vD9WHB-sXJytJUqRoSHwRRXumU8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9310805/original/018959900_1785371554-Gemini_Generated_Image_skzpy7skzpy7skzp.jpg"
+  },
   {
    "title": "Harga Emas Dunia Babak Belur Pekan Ini, The Fed Jadi Biang Keroknya",
    "snippet": "Harga emas dunia melemah 1,60% dalam sepekan. The Fed menaikkan suku bunga dan mengisyaratkan pengetatan moneter lanjutan pada 2027.",
@@ -66,7 +96,7 @@
    "title": "Emas Antam Ambruk! Harga Jual Turun Rp 45.000, Buyback Rp 80.000",
    "snippet": "Harga emas Antam hari ini turun signifikan menjadi Rp 2.485.000 per gram. Buyback emas juga jatuh hingga Rp 2.195.000 per gram. Simak rincian lengkapnya!",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8793046/emas-antam-ambruk-harga-jual-turun-rp-45-000-buyback-rp-80-000",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1796958999,
@@ -1071,26 +1101,6 @@
    "lang": "id",
    "time": 1796432500,
    "image": "https://images.bloombergtechnoz.com/data/2024/12/image-20241204082233.jpg"
-  },
-  {
-   "title": "Harga Emas Galeri 24, UBS, Antam dan Antam Retro Hari Ini Melonjak Semua",
-   "snippet": "Jakarta, CNBC Indonesia - Harga emas batangan yang tersedia di Galeri 24 milik Pegadaian melonjak pada hari ini, Sabtu (5/12/2026) pukul 07.33 WIB.",
-   "url": "https://www.cnbcindonesia.com/research/20261205075029-128-791313/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-melonjak-semua",
-   "source": "CNBC_RESEARCH",
-   "publisher": "CNBC Indonesia",
-   "lang": "id",
-   "time": 1796432437,
-   "image": "https://awsimages.detik.net.id/visual/2026/11/06/suasana-galeri-24-di-jakarta-jumat-6112026-cnbc-indonesiatri-susilo-1793948547735_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Harga Emas Hari Ini Melemah Usai Rilis Data Ketenagakerjaan AS",
-   "snippet": "Harga emas meski turun tipis menjelang akhir pekan, tetapi secara mingguan harga logam mulia ini menguat 2%.",
-   "url": "https://www.liputan6.com/bisnis/read/8348760/harga-emas-hari-ini-melemah-usai-rilis-data-ketenagakerjaan-as",
-   "source": "LIPUTAN6_BISNIS",
-   "publisher": "Liputan6 Bisnis",
-   "lang": "id",
-   "time": 1796430338,
-   "image": "https://cdn1-production-images-kly.akamaized.net/xgGdM4XXEkFUooS9s0N898no_xc=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4089307/original/075313700_1657837181-Harga_Emas_Hari_Ini.jpeg"
   }
  ]
 }
