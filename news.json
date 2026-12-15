@@ -1,7 +1,27 @@
 {
- "updated": 1797256850,
+ "updated": 1797292885,
  "count": 100,
  "items": [
+  {
+   "title": "Harga Emas Dunia Hari Ini Anjlok Imbas Penguatan Dolar AS",
+   "snippet": "Harga emas merosot 1,8% seiring dolar Amerika Serikat (AS) yang melonjak di tengah kekhawatiran inflasi.",
+   "url": "https://www.liputan6.com/bisnis/read/8354295/harga-emas-dunia-hari-ini-anjlok-imbas-penguatan-dolar-as",
+   "source": "LIPUTAN6_BISNIS",
+   "publisher": "Liputan6 Bisnis",
+   "lang": "id",
+   "time": 1797292438,
+   "image": "https://cdn0-production-images-kly.akamaized.net/PGRbrIkAhhdPih1GwSU6kvs2g3c=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4723188/original/034031500_1705921925-fotor-ai-20240122181144.jpg"
+  },
+  {
+   "title": "Harga Emas Jatuh Hampir 2%, Ada Ancaman Baru yang Mengerikan",
+   "snippet": "Harga emas dunia melemah sekitar 2%.",
+   "url": "https://www.cnbcindonesia.com/research/20261215062639-128-794157/harga-emas-jatuh-hampir-2-ada-ancaman-baru-yang-mengerikan",
+   "source": "CNBC_NEWS",
+   "publisher": "CNBC Indonesia",
+   "lang": "id",
+   "time": 1797292262,
+   "image": "https://awsimages.detik.net.id/visual/2023/03/12/emas_169.jpeg?w=1200&q=90"
+  },
   {
    "title": "Rincian Harga Emas 24 Karat 14 Desember 2026 di Antam, Pegadaian hingga Hartadinata",
    "snippet": "Berikut daftar harga emas 24 karat di Antam, Pegadaian dan Hartadinata Abadi saat harga emas dunia turun pada Senin, (14/12/2026).",
@@ -46,7 +66,7 @@
    "title": "Harga Emas Antam Masih di Bawah Rp 2,5 Juta",
    "snippet": "Harga emas Antam stagnan di Rp 2.495.000 per gram hari ini. Rincian harga untuk berbagai ukuran juga tersedia. Cek informasi lengkapnya di sini.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8796977/harga-emas-antam-masih-di-bawah-rp-2-5-juta",
-   "source": "DETIK_FINANCE",
+   "source": "DETIK_EKBIS",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1797217987,
@@ -176,7 +196,7 @@
    "title": "Harga Emas Antam Anjlok Rp 55.000/Gram dalam Sepekan, Begini Pergerakannya",
    "snippet": "Harga emas Antam dalam sepekan ke belakang bergerak fluktuatif.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8795818/harga-emas-antam-anjlok-rp-55-000-gram-dalam-sepekan-begini-pergerakannya",
-   "source": "DETIK_FINANCE",
+   "source": "DETIK_EKBIS",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1797136254,
@@ -981,26 +1001,6 @@
    "lang": "id",
    "time": 1796693162,
    "image": "https://cdn0-production-images-kly.akamaized.net/H8aWZ5xZaHqodRpQ12l_EahT5cs=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9309012/original/011632200_1785214700-Gemini_Generated_Image_5o6uim5o6uim5o6u.jpg"
-  },
-  {
-   "title": "Harga Emas Turun Usai Naik 3 Hari Beruntun, Pilih Jual atau Beli?",
-   "snippet": "Harga emas dunia turun pada perdagangan kemarin. Koreksi datang usai harga sang logam mulia naik tiga hari beruntun.",
-   "url": "https://www.bloombergtechnoz.com/detail-news/129966/harga-emas-turun-usai-naik-3-hari-beruntun-pilih-jual-atau-beli",
-   "source": "BLOOMBERG_TECHNOZ",
-   "publisher": "Bloomberg Technoz",
-   "lang": "id",
-   "time": 1796688048,
-   "image": "https://images.bloombergtechnoz.com/data/2026/02/image-20260207074517.jpg"
-  },
-  {
-   "title": "Harga Emas Jatuh Lagi, Bandar Mendadak Lebih Waspada",
-   "snippet": "Harga emas dunia melemah tertekan aksi ambil untung setelah sempat menyentuh level tertinggi dua pekan",
-   "url": "https://www.cnbcindonesia.com/research/20261208063658-128-791846/harga-emas-jatuh-lagi-bandar-mendadak-lebih-waspada",
-   "source": "CNBC_RESEARCH",
-   "publisher": "CNBC Indonesia",
-   "lang": "id",
-   "time": 1796687239,
-   "image": "https://awsimages.detik.net.id/visual/2022/10/06/emas_169.jpeg?w=1200&q=90"
   }
  ]
 }
