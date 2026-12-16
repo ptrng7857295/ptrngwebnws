@@ -1,7 +1,37 @@
 {
- "updated": 1797375685,
- "count": 103,
+ "updated": 1797379255,
+ "count": 105,
  "items": [
+  {
+   "title": "Sempat Babak Belur, Harga Emas Bangkit dan Langsung Balas Dendam",
+   "snippet": "prospek kenaikan suku bunga Federal Reserve (The Fed) pada tahun depan masih membayangi pergerakan logam mulia.",
+   "url": "https://www.cnbcindonesia.com/research/20261216063512-128-794564/sempat-babak-belur-harga-emas-bangkit-langsung-balas-dendam",
+   "source": "CNBC_NEWS",
+   "publisher": "CNBC Indonesia",
+   "lang": "id",
+   "time": 1797378920,
+   "image": "https://awsimages.detik.net.id/visual/2023/01/19/emas_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Harga Emas Hari Ini Menguat Tersengat Aksi Beli hingga Dolar AS Melemah",
+   "snippet": "Harga emas di pasar spot dan kontrak berjangka emas AS menguat. Aksi beli dan dolar AS melemah tipis membayangi harga emas.",
+   "url": "https://www.liputan6.com/bisnis/read/8354948/harga-emas-hari-ini-menguat-tersengat-aksi-beli-hingga-dolar-as-melemah",
+   "source": "LIPUTAN6_BISNIS",
+   "publisher": "Liputan6 Bisnis",
+   "lang": "id",
+   "time": 1797378833,
+   "image": "https://cdn0-production-images-kly.akamaized.net/PGRbrIkAhhdPih1GwSU6kvs2g3c=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4723188/original/034031500_1705921925-fotor-ai-20240122181144.jpg"
+  },
+  {
+   "title": "Modus Penyelundupan Emas Rp 2,2 T di New York yang Seret UBS",
+   "snippet": "Perusahaan emas asal Indonesia, UBS, terseret skandal penyelundupan emas di Amerika Serikat (AS).",
+   "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8799982/modus-penyelundupan-emas-rp-2-2-t-di-new-york-yang-seret-ubs",
+   "source": "DETIK_FINANCE",
+   "publisher": "detikFinance",
+   "lang": "id",
+   "time": 1797376102,
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/09/ilustrasi-emas-batangan-1791532771794_169.png?w=360&q=90"
+  },
   {
    "title": "Kronologi Produsen RI UBS Gold Terseret Skandal Emas Rp2,2 T di AS",
    "snippet": "PT UBS Gold terlibat dugaan penyelundupan emas senilai US$120 juta di AS. Perusahaan ini dituduh bersekongkol untuk menghindari bea masuk.",
@@ -36,7 +66,7 @@
    "title": "Geger! UBS Terseret Kasus Penyelundupan Emas Rp 2,2 T ke New York",
    "snippet": "Toko perhiasan di Midtown Manhattan, New York, Amerika Serikat (AS) baru saja digrebek aparat federal.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8798956/geger-ubs-terseret-kasus-penyelundupan-emas-rp-2-2-t-ke-new-york",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1797315164,
@@ -86,7 +116,7 @@
    "title": "Harga Emas Antam Hari Ini Jatuh!",
    "snippet": "Harga emas Antam turun Rp 24.000 per gram menjadi Rp 2.471.000. Penurunan harga juga terjadi pada buyback, kini Rp 2.189.000 per gram.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8798596/harga-emas-antam-hari-ini-jatuh",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1797303684,
@@ -1021,16 +1051,6 @@
    "lang": "id",
    "time": 1796774713,
    "image": "https://images.bloombergtechnoz.com/data/2026/06/image-20260627094207.jpg"
-  },
-  {
-   "title": "Harga Emas Mulai Bikin Cemas, Semua Menanti Keputusan Genting Hari Ini",
-   "snippet": "Harga emas melemah tipis pada perdagangan Selasa (8/12/2026)",
-   "url": "https://www.cnbcindonesia.com/research/20261209061247-128-792223/harga-emas-mulai-bikin-cemas-semua-menanti-keputusan-genting-hari-ini",
-   "source": "CNBC_RESEARCH",
-   "publisher": "CNBC Indonesia",
-   "lang": "id",
-   "time": 1796773202,
-   "image": "https://awsimages.detik.net.id/visual/2022/05/30/emas_169.jpeg?w=1200&q=90"
   }
  ]
 }
