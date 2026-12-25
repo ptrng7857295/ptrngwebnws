@@ -1,6 +1,6 @@
 {
- "updated": 1798203683,
- "count": 101,
+ "updated": 1798207263,
+ "count": 100,
  "items": [
   {
    "title": "World Gold Council Ungkap 3 Skenario Harga Emas pada 2027",
@@ -26,7 +26,7 @@
    "title": "Harga Emas Antam Naik Tipis Hari Ini",
    "snippet": "Harga emas Antam hari ini naik Rp 2.000 per gram menjadi Rp 2.442.000. Rincian harga dari 0,5 gram hingga 1.000 gram juga tersedia.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813321/harga-emas-antam-naik-tipis-hari-ini",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1798180221,
@@ -96,7 +96,7 @@
    "title": "Natal Berdarah! Rekor Teburuk 13 Tahun, Harga Emas Sudah Anjlok 35%",
    "snippet": "Harga emas babak belur pada pekan Natal tahun ini.",
    "url": "https://www.cnbcindonesia.com/research/20261225062151-128-797131/natal-berdarah-rekor-teburuk-13-tahun-harga-emas-sudah-anjlok-35",
-   "source": "CNBC_NEWS",
+   "source": "CNBC_RESEARCH",
    "publisher": "CNBC Indonesia",
    "lang": "id",
    "time": 1798155903,
@@ -146,7 +146,7 @@
    "title": "Harga Emas Antam Bangkit, Naik Rp 10.000/Gram",
    "snippet": "Harga emas Antam hari ini berbalik menguat setelah sebelumnya melemah.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8811778/harga-emas-antam-bangkit-naik-rp-10-000-gram",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1798084831,
@@ -1001,16 +1001,6 @@
    "lang": "id",
    "time": 1797638400,
    "image": "https://awsimages.detik.net.id/visual/2023/03/12/emas-3_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Antam Signature, Inovasi Baru Belanja Emas di Jakarta",
-   "snippet": "Butik Emas Antam Signature hadir dengan layanan modern, konsultasi, dan teknologi untuk memberikan pengalaman belanja emas yang lebih nyaman.",
-   "url": "https://finance.detik.com/foto-bisnis/d-8804254/antam-signature-inovasi-baru-belanja-emas-di-jakarta",
-   "source": "DETIK_FINANCE",
-   "publisher": "detikFinance",
-   "lang": "id",
-   "time": 1797600649,
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/antam-signature-inovasi-baru-belanja-emas-di-jakarta-1797592569142_169.jpeg?w=360&q=90"
   }
  ]
 }
