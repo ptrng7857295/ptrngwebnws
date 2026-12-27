@@ -1,7 +1,17 @@
 {
- "updated": 1798380064,
- "count": 93,
+ "updated": 1798383650,
+ "count": 94,
  "items": [
+  {
+   "title": "Geger Transaksi Jual Beli Emas Ilegal Rp25,8 Triliun",
+   "snippet": "Polri berkolaborasi dengan PPATK dalam rangka penelusuran transaksi keuangan dalam pengungkapan perkara ini.",
+   "url": "https://www.cnbcindonesia.com/news/20261226051919-4-797266/geger-transaksi-jual-beli-emas-ilegal-rp258-triliun",
+   "source": "CNBC_NEWS",
+   "publisher": "CNBC Indonesia",
+   "lang": "id",
+   "time": 1798380000,
+   "image": "https://awsimages.detik.net.id/visual/2024/06/13/singapura-punya-cadangan-emas-240-ton-kok-ri-cuma-78-ton_169.jpeg?w=1200&q=90"
+  },
   {
    "title": "4 Penentu Harga Emas Tahun Depan",
    "snippet": "Suku bunga, dolar AS, geopolitik, dan pembelian bank sentral menjadi empat faktor penentu harga emas pada 2027.",
@@ -36,7 +46,7 @@
    "title": "Harga Emas Antam Rontok Dalam Sepekan, Begini Pergerakannya",
    "snippet": "Harga emas Antam dalam sepekan ini bergerak fluktuatif dengan kecenderungan menurun.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8815249/harga-emas-antam-rontok-dalam-sepekan-begini-pergerakannya",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1798345839,
@@ -86,7 +96,7 @@
    "title": "Harga Emas Antam Hari Ini Betah di Rp 2,44 Juta/Gram",
    "snippet": "Harga emas Antam 24 karat masih di level Rp 2.442.000 per gram.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814207/harga-emas-antam-hari-ini-betah-di-rp-2-44-juta-gram",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1798257655,
@@ -186,7 +196,7 @@
    "title": "Harga Emas Antam Naik Tipis Hari Ini",
    "snippet": "Harga emas Antam hari ini naik Rp 2.000 per gram menjadi Rp 2.442.000. Rincian harga dari 0,5 gram hingga 1.000 gram juga tersedia.",
    "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813321/harga-emas-antam-naik-tipis-hari-ini",
-   "source": "DETIK_EKBIS",
+   "source": "DETIK_FINANCE",
    "publisher": "detikFinance",
    "lang": "id",
    "time": 1798180221,
